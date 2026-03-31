@@ -1,0 +1,48 @@
+name: obd_health_analyzer
+description: A production-ready Flutter app for OBD-II vehicle health diagnostics analysis.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # State Management
+  riverpod: ^2.4.0
+  flutter_riverpod: ^2.4.0
+  
+  # Bluetooth
+  flutter_blue_plus: ^1.31.0
+  
+  # Async & Streams
+  async: ^2.11.0
+  
+  # UI & Material
+  cupertino_icons: ^1.0.6
+  
+  # Logging & Debugging
+  logger: ^2.0.0
+  
+  # Utils
+  equatable: ^2.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^3.0.0
+  test: ^1.24.0
+  mockito: ^5.4.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/icons/
+    - assets/images/

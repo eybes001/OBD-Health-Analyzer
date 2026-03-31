@@ -1,0 +1,63 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+.idea/
+.vscode/
+.DS_Store
+
+# Xcode
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspace/xcuserdata/
+DerivedData/
+.swiftpm/xcode/
+
+# Android
+.gradle/
+local.properties
+generated_plugins.cmake
+google-services.json
+
+# macOS
+Pods/
+.symlinks/
+flutter/Flutter-Debug.xcconfig
+flutter/Flutter-Release.xcconfig
+flutter/generated_plugins.cmake
+
+# iOS
+Pods/
+Podfile.lock
+
+# Coverage
+coverage/
+lcov.info
+
+# Logs
+*.log
+flutter_*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build directories
+/build/
+/dist/
+/out/
+EFI
